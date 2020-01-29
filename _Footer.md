@@ -8,5 +8,13 @@ Next meeting Sunday January 26 19:00.
 Team met online using Discord. setup the Laravel environment. and started working on sprint 1.
 Everyone in team UUUB10 joined.
 Time spent : 2hours.
-Next meeting Tuesday Jan 28 19:00.
+Next meeting Tuesday Jan 28 20:00.
+
+3rd meeting
+28 January 2020 20:00
+Team met online using Discord. to complete sprint one.
+Everyone in team UUUB10 joined.
+Time spent : 2hours.
+Next meeting Friday Jan 31 13:55.
+
 
