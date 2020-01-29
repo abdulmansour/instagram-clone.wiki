@@ -12,9 +12,9 @@ Next meeting Tuesday Jan 28 20:00.
 
 3rd meeting
 28 January 2020 20:00
-Team met online using Discord. to complete sprint one.
+Team met online using Discord. Revise & complete sprint one.
 Everyone in team UUUB10 joined.
-Time spent : 2hours.
+Time spent : 1hours.
 Next meeting Friday Jan 31 13:55.
 
 
