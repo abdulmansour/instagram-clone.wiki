@@ -26,9 +26,14 @@ Next meeting Sunday Feb 2nd 12:00.
 
 5th meeting
 3 Feb 2nd 12:00
-Team met online.
+Team met online to discuss the splitting of tasks of the core features.
 Everyone in team UUUB10 joined.
-Time spent : \ mins.
-Next meeting nd 12:00.
+Abdulmansour will be working on the DB design
+Ahmed will work on US-2
+Tommy will work on US-3
+Marc will work on US-4
+The team will verify US-1
+Time spent : 30 mins.
+Next meeting Tuesday Feb 4th 12:00.
 
 
