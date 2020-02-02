@@ -17,4 +17,18 @@ Everyone in team UUUB10 joined.
 Time spent : 1hours.
 Next meeting Friday Jan 31 13:55.
 
+4th meeting
+31 January 2020 13:55
+Team met with clients at tutorial.
+Everyone in team UUUB10 joined.
+Time spent : 15 mins.
+Next meeting Sunday Feb 2nd 12:00.
+
+5th meeting
+3 Feb 2nd 12:00
+Team met online.
+Everyone in team UUUB10 joined.
+Time spent : \ mins.
+Next meeting nd 12:00.
+
 
