@@ -1,39 +1,56 @@
-1st meeting 
+# 1st meeting 
 24 January 2020 13:55 pm
 The team met, exchanged contact information and set up a new meeting to work on Sprint one.
 Next meeting Sunday January 26 19:00.
 
-2nd meeting
+# 2nd meeting
 26 January 2020 18:50
 Team met online using Discord. setup the Laravel environment. and started working on sprint 1.
 Everyone in team UUUB10 joined.
 Time spent : 2hours.
 Next meeting Tuesday Jan 28 20:00.
 
-3rd meeting
+# 3rd meeting
 28 January 2020 20:00
 Team met online using Discord. Revise & complete sprint one.
 Everyone in team UUUB10 joined.
 Time spent : 1hours.
 Next meeting Friday Jan 31 13:55.
 
-4th meeting
+# 4th meeting
 31 January 2020 13:55
 Team met with clients at tutorial.
 Everyone in team UUUB10 joined.
 Time spent : 15 mins.
 Next meeting Sunday Feb 2nd 12:00.
 
-5th meeting
-3 Feb 2nd 12:00
+# 5th meeting
+Feb 2nd 2020 12:00
 Team met online to discuss the splitting of tasks of the core features.
 Everyone in team UUUB10 joined.
-Abdulmansour will be working on the DB design
-Ahmed will work on US-2
-Tommy will work on US-3
-Marc will work on US-4
+For sprint 2:
+Abdulrahim will be working on the DB design & US-2 "create, edit, view a posting a picture with a text description"
+Ahmed will work on US-3 "following a user"
+For Sprint 3:
+Marc will work on US-4 "commenting on a post"
+Tommy will work on US-5 "liking a picture
 The team will verify US-1
 Time spent : 30 mins.
-Next meeting Tuesday Feb 4th 12:00.
+Next meeting Friday Feb 7th 19:00.
+
+# 6th meeting:
+Feb 7th 2020, 19:00
+Quick meeting after midterm to make sure team is aligned and set new meeting for sunday the 9th of February at 12:00.
+Next meeting Sunday Feb 9th 12:00.
+
+# 6th meeting:
+Sunday Feb 9th 12:00
+Verifying progress within the Team, everyone is working on their user story.
+Tommy will verify the PHP unit testing for Laravel
+Abdulrahim will continue working US-2 and create a pull request for the team to verify, once verification is done a merge to master will be approved by team.
+Ahmed will continue to work on US-3 and create a pull request for the team to verify, once verification is done a merge to master will be approved by team.
+Mark will continue working on US-4 to have some work to show for sprint 2.
+Next meeting Sunday Feb 11th 19:00 to see progress.
+
 
 
