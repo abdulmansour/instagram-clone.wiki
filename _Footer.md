@@ -52,7 +52,7 @@
 * Mark will continue working on US-4 to have some work to show for sprint 2.
 * Everyone in team UUUB10 joined.
 * Time spent : 1hours.
-### Next meeting Sunday Feb 11th 19:00 to see progress.
+### Next meeting Thursday Feb 11th 21:15 to see progress and review sprint 2 details.
 
 
 
