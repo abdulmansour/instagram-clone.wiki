@@ -60,8 +60,8 @@
 * Tommy will verify the PHP unit testing for Laravel -DONE
 * Abdulrahim will continue working US-2 and create a pull request for the team to verify, once verification is done a merge to master will be approved by team -DONE
 * Ahmed will continue to work on US-3 and create a pull request for the team to verify, once verification is done a merge to master will be approved by team DONE, **need to work on bug**
-* Mark will continue working on US-4 to have some work to show for sprint 2 - In progress
+* Mark will continue working on US-4 to have some work to show for sprint 3 - In progress
 * Everyone in team UUUB10 joined.
-* Time spent : 1hours.
+* Time spent : 1 hour.
 ### Next meeting Friday Feb 14th 13:55 for sprint 2 grading.
 
