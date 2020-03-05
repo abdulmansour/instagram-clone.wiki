@@ -65,3 +65,20 @@
 * Time spent : 1 hour.
 ### Next meeting Friday Feb 14th 13:55 for sprint 2 grading.
 
+# 8th meeting:
+## Friday Feb 14th 13:55
+* Verifying sprint 2.
+* Everyone in team UUUB10 joined.
+* Time spent : 1 hour.
+### Next meeting Wednesday March 4th 19:00 for sprint 3 review.
+
+# 9th meeting:
+## Wednesday March 4th 19:00
+* Verifying progress within the Team and validating sprint 3.
+* Tommy will finish up functional testing
+* Abdulrahim will continue working US-6 and create block diagrams as per sprint requirement.
+* Ahmed : US-3 was merged and verified
+* Mark : US-4 was merged and verified
+* Everyone in team UUUB10 joined.
+* Time spent : 2 hour.
+### Next meeting Friday March 7th 13:55 for sprint 3 grading.
