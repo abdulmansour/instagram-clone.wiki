@@ -82,3 +82,12 @@
 * Everyone in team UUUB10 joined.
 * Time spent : 2 hour.
 ### Next meeting Friday March 7th 13:55 for sprint 3 grading.
+
+# 10th meeting:
+## Saturday March 29th 12:00
+* Verifying progress within the Team and validating sprint 4.
+* Tommy will finish up functional testing
+* We all worked on report and presentation slides
+* Everyone in team UUUB10 joined.
+* Time spent : 4 hour.
+### Next meeting Friday April 3rd 13:55 for sprint 4 grading. and possibly demo in the evening.
