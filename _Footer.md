@@ -91,3 +91,11 @@
 * Everyone in team UUUB10 joined.
 * Time spent : 4 hour.
 ### Next meeting Friday April 3rd 13:55 for sprint 4 grading. and possibly demo in the evening.
+
+11th meeting:
+Wednesday April 8th 11:00
+Verifying progress within the Team and validating sprint 4.
+complete the project report
+Everyone in team UUUB10 joined.
+Time spent : 4 hour.
+Next meeting : none.
